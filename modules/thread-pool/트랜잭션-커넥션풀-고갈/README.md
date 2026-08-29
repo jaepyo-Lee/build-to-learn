@@ -33,7 +33,7 @@ DB 커넥션풀 고갈
 - `LongRunningTaskService`: 5초 동안 실행되는 스레드풀 작업
 - `FailureScenarioController`: 장애 재현 API
 - `application.yml`: HikariCP 최대 커넥션 3개, 커넥션 획득 타임아웃 2초
-- `docker-compose.yml`: PostgreSQL 16 실행 환경
+- `docker-compose.yml`: MySQL 8.4 실행 환경
 
 장애를 만드는 핵심 코드는 다음과 같다.
 
@@ -71,7 +71,7 @@ DB 커넥션풀: 최대 커넥션 3개
 커넥션 획득 타임아웃: 2초
 ```
 
-PostgreSQL을 실행하고 Maven·JDK가 포함된 Docker 컨테이너에서 Spring 애플리케이션을 실행했다.
+MySQL을 실행하고 Maven·JDK가 포함된 Docker 컨테이너에서 Spring 애플리케이션을 실행한다.
 
 ```bash
 docker compose -p thread-pool-lab up -d

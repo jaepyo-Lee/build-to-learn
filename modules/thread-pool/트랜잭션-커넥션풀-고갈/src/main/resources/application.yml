@@ -2,7 +2,7 @@ spring:
   application:
     name: transaction-connection-pool-exhaustion
   datasource:
-    url: jdbc:postgresql://localhost:5432/thread_pool_lab
+    url: jdbc:mysql://localhost:3306/thread_pool_lab?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
     username: lab
     password: lab
     hikari:
