@@ -32,3 +32,11 @@ modules/<topic>/
 ```text
 궁금증 → 가설 → 코드 실험 → 관찰 → 결론 → 새로운 질문
 ```
+
+## 현재 공부한 상황
+
+| 상황명 | 모듈 |
+|---|---|
+| 입출력 대기 작업에서 순차·스레드풀·비동기 처리 속도 비교 | [스레드풀 속도 비교](modules/thread-pool/README.md) |
+| Spring에서 스레드풀을 이용한 병렬·비동기 처리 구현 | [Spring 병렬·비동기 처리](modules/thread-pool/spring-concurrency/README.md) |
+| 트랜잭션이 스레드풀 작업을 기다리며 DB 커넥션풀이 고갈되는 장애 | [트랜잭션과 커넥션풀 고갈](modules/thread-pool/트랜잭션-커넥션풀-고갈/README.md) |

@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: transaction-connection-pool-exhaustion
+  datasource:
+    url: jdbc:postgresql://localhost:5432/thread_pool_lab
+    username: lab
+    password: lab
+    hikari:
+      maximum-pool-size: 3
+      minimum-idle: 3
+      connection-timeout: 2000
+      leak-detection-threshold: 2000
+  sql:
+    init:
+      mode: always
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+  metrics:
+    tags:
+      application: transaction-connection-pool-exhaustion
+
+logging:
+  level:
+    com.zaxxer.hikari: INFO
+    learn.build.threadpool: INFO
